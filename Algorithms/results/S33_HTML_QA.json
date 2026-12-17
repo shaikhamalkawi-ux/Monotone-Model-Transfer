@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "cases": 160,
+  "values": 480,
+  "max_gap": 0.0,
+  "scope": "JS core versus Python pair enumeration; in-memory Chromium interaction test, not local-file URL verification",
+  "browser_smoke": "PASS: in-memory HTML rendering, default example, single row, invalid CSV, file loading, reset, no uncaught errors. Direct file URL was blocked by environment."
+}

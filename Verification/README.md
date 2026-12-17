@@ -1,0 +1,3 @@
+# Mathematical and numerical verification
+
+The archived R02 synthetic suite is `../Algorithms/test_exact.py`, run from `Algorithms/`. It checks 480 LP cases, 12,000 two-dimensional sweep/enumeration comparisons, 195 constructive cases and 48 adversarial-corner cases. The archived result is `../Algorithms/results/S31_QA.json`. `../Algorithms/results/S33_HTML_QA.json` records the 160-case JavaScript comparison and earlier browser smoke test. The physical replay and derived ledger QA are separate; they are not additional independent valve experiments. A clean second full raw replay of R02 was not performed in that development cycle.

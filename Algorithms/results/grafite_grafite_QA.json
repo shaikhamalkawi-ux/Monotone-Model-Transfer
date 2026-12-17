@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "rmse_parity": 2,
+  "E200_brute_checks": 63,
+  "max_brute_gap_mm": 8.881784197001252e-16,
+  "S27_parity": 12,
+  "rows": 120
+}

@@ -1,0 +1,11 @@
+{
+  "lp_checks": 480,
+  "sweep_checks": 12000,
+  "constructive_cases": 195,
+  "adversarial_corner_checks": 48,
+  "max_lp_gap": 4.440892098500626e-16,
+  "max_sweep_gap": 1.5543122344752192e-15,
+  "max_adversarial_gap": 0.0,
+  "single_record_counterexample": "best=0, adversarial_refit=0, fixed_map=1",
+  "status": "PASS"
+}

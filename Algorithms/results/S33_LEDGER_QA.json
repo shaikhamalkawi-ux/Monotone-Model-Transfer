@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "rows": 480,
+  "quantifier_and_diagonal_identity_rows": 480,
+  "monotonicity_adjacent_comparisons": 920,
+  "cross_positive": 240,
+  "cross_total": 240,
+  "R01_manifest_pass": 22,
+  "R01_package_sha256": "0e48c9ed017d839f1beb075c682926dec5f8e73c611504f679f59df9c720562d"
+}
